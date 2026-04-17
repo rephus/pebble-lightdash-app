@@ -1,0 +1,46 @@
+{
+  "name": "pebble-lightdash",
+  "author": "javier@lightdash.com",
+  "version": "0.1.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Lightdash",
+    "uuid": "284962c2-fc40-4357-8b82-3a59dbd0c8ce",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": ["configurable"],
+    "messageKeys": [
+      "TILE_INDEX",
+      "TILE_COUNT",
+      "TILE_KIND",
+      "TILE_TITLE",
+      "TILE_VALUE",
+      "TILE_SUBTITLE",
+      "TILE_SERIES",
+      "TILE_BARS",
+      "TILE_GRID",
+      "TILE_ERROR",
+      "TILE_COLOR",
+      "TILE_SECTIONS",
+      "TILE_LEGEND",
+      "REFRESH_TILE"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}
